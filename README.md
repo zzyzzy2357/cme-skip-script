@@ -20,7 +20,7 @@
 1. 先安装油猴扩展：[Tampermonkey](https://www.tampermonkey.net/)（推荐）或 Violentmonkey
 2. 点下面链接直接安装：
    
-   👉 **[安装脚本](https://raw.githubusercontent.com/zzyzzy2357/cme-skip-script/main/继续医学教育公需课跳过脚本（公益免费）.user.js)**
+   👉 **[安装脚本](https://raw.githubusercontent.com/zzyzzy2357/cme-skip-script/main/%E7%BB%A7%E7%BB%AD%E5%8C%BB%E5%AD%A6%E6%95%99%E8%82%B2%E5%85%AC%E9%9C%80%E8%AF%BE%E8%B7%B3%E8%BF%87%E8%84%9A%E6%9C%AC%EF%BC%88%E5%85%AC%E7%9B%8A%E5%85%8D%E8%B4%B9%EF%BC%89.user.js)**
 
    也可以点仓库里那个 `.user.js` 文件，再点右上角 **Raw** 按钮。
 3. 脚本会自动装到油猴面板里，之后直接打开学习平台就能用
